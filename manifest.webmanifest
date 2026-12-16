@@ -1,0 +1,1 @@
+{"name":"Matcha Scan","short_name":"Matcha Scan","description":"Pemindai barcode NIS dan penilaian siswa offline","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0b0c0b","theme_color":"#10110f","icons":[{"src":"logo.webp","sizes":"1024x1024","type":"image/webp","purpose":"any maskable"}]}
